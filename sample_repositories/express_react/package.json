@@ -1,0 +1,11 @@
+{
+  "name": "express-react-sample",
+  "description": "Tasks API and React client",
+  "dependencies": {
+    "express": "4.21.2",
+    "mongoose": "8.8.4"
+  },
+  "scripts": {
+    "start": "node server/index.js"
+  }
+}
